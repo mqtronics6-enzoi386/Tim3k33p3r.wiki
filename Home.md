@@ -1,0 +1,3 @@
+Welcome to the Tim3k33p3r wiki!
+Nuvoton: This is a real Taiwanese semiconductor company. They are known for manufacturing microcontrollers and other integrated circuits, including many related to audio, voice, and speech.
+​NSP: Nuvoton uses "NSP" as a product series name for some of their voice assistance solutions, such as the "NSP series voice assistance solution." This series of chips is designed to handle voice commands and provide audio fee
